@@ -6,7 +6,7 @@ It was built as a **technical and gameplay exploration**, not a full or finished
 
 ---
 
-[Gameplay GIF](./gameplay.gif)
+![Gameplay GIF](./gameplay.gif)
 
 ##  Project Status
 
